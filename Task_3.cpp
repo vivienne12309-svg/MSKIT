@@ -6,7 +6,6 @@ int main()
     double eps, S = 0.0, y;
     int k = 1;
 
-    // Введення похибки
     printf("Enter value of epsilon: ");
     scanf_s("%lf", &eps);
 
